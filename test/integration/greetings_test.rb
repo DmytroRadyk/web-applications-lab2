@@ -7,6 +7,6 @@ class GreetingsTest < ActionDispatch::IntegrationTest
     assert_equal "goodbye, world!", response.body
     get root_path
     assert_response :success
-    assert_select "h1", "Люди мініблогу"
+    assert_select "h1", "Користувачі"
   end
 end
