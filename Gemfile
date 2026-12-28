@@ -7,7 +7,7 @@ gem "jbuilder"
 gem "tzinfo-data", platforms: %i[windows jruby]
 
 group :development, :test do
-  gem "sqlite3", "~> 2.0"
+  gem "sqlite3", "~> 2.11"
 end
 group :production do
   gem "pg", "~> 1.5"
